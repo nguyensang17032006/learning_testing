@@ -1,0 +1,3 @@
+invalidPhone,expectedError
+abcdefg,Billing Phone is not a valid phone number.
+09012abc67,Billing Phone is not a valid phone number.

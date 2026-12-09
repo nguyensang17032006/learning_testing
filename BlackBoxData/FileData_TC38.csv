@@ -1,0 +1,8 @@
+firstName,lastName,address,city,postcode,phone,email,expectedError
+"",Nguyen,123 Main Street,San Francisco,94105,0901234567,sangtest@gmail.com,Billing First name is a required field.
+Sang,"",123 Main Street,San Francisco,94105,0901234567,sangtest@gmail.com,Billing Last name is a required field.
+Sang,Nguyen,"",San Francisco,94105,0901234567,sangtest@gmail.com,Billing Street address is a required field.
+Sang,Nguyen,123 Main Street,"",94105,0901234567,sangtest@gmail.com,Billing Town / City is a required field.
+Sang,Nguyen,123 Main Street,San Francisco,"",0901234567,sangtest@gmail.com,Billing ZIP Code is a required field.
+Sang,Nguyen,123 Main Street,San Francisco,94105,"",sangtest@gmail.com,Billing Phone is a required field.
+Sang,Nguyen,123 Main Street,San Francisco,94105,0901234567,"",Billing Email address is a required field.
