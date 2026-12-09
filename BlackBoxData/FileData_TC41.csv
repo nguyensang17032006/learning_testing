@@ -1,0 +1,3 @@
+invalidPostcode,expectedError
+ABCDE,Billing ZIP Code is not a valid postcode / ZIP.
+123,Billing ZIP Code is not a valid postcode / ZIP.
